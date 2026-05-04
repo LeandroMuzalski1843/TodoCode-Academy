@@ -1,0 +1,12 @@
+com\mycompany\intento2jsp\servlets\SvEliminar.class
+com\mycompany\intento2jsp\servlets\SvUsuarios.class
+com\mycompany\intento2jsp\JakartaRestConfiguration.class
+logica\Controladora.class
+logica\Usuarios.class
+persistencia\UsuariosJpaController.class
+persistencia\exceptions\NonexistentEntityException.class
+persistencia\exceptions\PreexistingEntityException.class
+persistencia\ControladoraPersistencia.class
+persistencia\exceptions\IllegalOrphanException.class
+com\mycompany\intento2jsp\resources\JakartaEE8Resource.class
+com\mycompany\intento2jsp\servlets\SvEditar.class

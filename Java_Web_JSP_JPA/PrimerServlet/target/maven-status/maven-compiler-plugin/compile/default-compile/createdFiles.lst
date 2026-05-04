@@ -1,0 +1,4 @@
+logica\Usuarios.class
+com\mycompany\primerservlet\exceptions\NonexistentEntityException.class
+persistencia\exceptions\IllegalOrphanException.class
+com\mycompany\primerservlet\exceptions\PreexistingEntityException.class
